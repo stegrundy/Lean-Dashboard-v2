@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lean Systems 2026 Dashboard - Refreshed June 03, 2026</title>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    :root {
+      --text-primary: #1a1a1a;
+      --text-secondary: #666666;
+      --text-muted: #888888;
+      --bg-page: #f8f9fa;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f3f4;
+      --accent: #2563eb;
+      --accent-light: #dbeafe;
+      --success: #16a34a;
+      --border: #e5e7eb;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      background: var(--bg-page);
+    }
+
+    .container {
+      max-width: 72rem;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 3rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-primary);
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      font-size: 1.25rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      padding: 1.5rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      color: var(--accent);
+    }
+
+    .card h2 {
+      margin: 0 0 1rem 0;
+      font-size: 1.25rem;
+      line-height: 1.4;
+    }
+
+    .card p {
+      color: var(--text-secondary);
+      margin: 0 0 1.5rem 0;
+      flex-grow: 1;
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 1rem;
+    }
+    
+    .meta-info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+    
+    .meta-date {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .tag {
+      background: var(--bg-subtle);
+      padding: 0.25rem 0.75rem;
+      border-radius: 1rem;
+      font-weight: 500;
+    }
+
+    .link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .link-btn:hover {
+      text-decoration: underline;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    @media print {
+      body { padding: 0; background: #fff; }
+      .card { box-shadow: none; break-inside: avoid; }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Lean Systems 2026</h1>
+      <p class="subtitle">Curated insights on Lean 4.0, AI integration, and modern operational excellence<br><span style="font-size: 0.9rem; color: var(--text-muted);">Last Refreshed: June 03, 2026</span></p>
+    </header>
+
+    <h2 class="section-title"><i data-lucide="trending-up"></i> Top Industry Trends</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="linkedin"></i>
+          <span class="tag">LinkedIn Pulse</span>
+        </div>
+        <h2>Top 10 Lean Manufacturing Tools Every Professional Should Know</h2>
+        <p>A comprehensive guide to mastering essential lean tools, from value-stream mapping to rapid changeovers, to reduce lead times and empower teams. 【web-linkedin-29b84c8a】</p>
+        <div class="card-meta">
+          <div class="meta-info">
+            <span>LinkedIn Pulse</span>
+            <span class="meta-date"><i data-lucide="calendar" size="12"></i> Mar 23, 2026</span>
+          </div>
+          <a href="https://www.linkedin.com/pulse/top-10-lean-manufacturing-tools-every-professional-adebayo-vun7e" class="link-btn" target="_blank">Read Article <i data-lucide="arrow-right" size="16"></i></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="users"></i>
+          <span class="tag">Conference Insights</span>
+        </div>
+        <h2>10 Takeaways from the Lean Summit 2026</h2>
+        <p>Key insights from 528 lean community members in Houston, focusing on leadership, management systems, and the deep connection between lean and AI technology. 【web-lean-f72be580】</p>
+        <div class="card-meta">
+          <div class="meta-info">
+            <span>Lean Enterprise Institute</span>
+            <span class="meta-date"><i data-lucide="calendar" size="12"></i> Mar 18, 2026</span>
+          </div>
+          <a href="https://www.lean.org/the-lean-post/articles/10-takeaways-from-the-lean-summit-2026" class="link-btn" target="_blank">Read Article <i data-lucide="arrow-right" size="16"></i></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="linkedin"></i>
+          <span class="tag">LinkedIn Pulse</span>
+        </div>
+        <h2>The 2026 Operational Excellence Blueprint</h2>
+        <p>Exploring the New House of Lean 2026: The classic pillars of the Toyota Production System, supercharged by an AI and IoT foundation while keeping human creativity at the core. 【web-linkedin-9aea159a】</p>
+        <div class="card-meta">
+          <div class="meta-info">
+            <span>LinkedIn Pulse</span>
+            <span class="meta-date"><i data-lucide="calendar" size="12"></i> Feb 22, 2026</span>
+          </div>
+          <a href="https://www.linkedin.com/pulse/2026-operational-excellence-blueprint-5-lean-tools-upgraded-andreev-53qbf" class="link-btn" target="_blank">Read Article <i data-lucide="arrow-right" size="16"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title"><i data-lucide="book-open"></i> Essential Reading</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="settings"></i>
+          <span class="tag">Lean 4.0</span>
+        </div>
+        <h2>Lean Industry 4.0: The 2026 Data-Driven Kaizen Strategy</h2>
+        <p>The dichotomy between Lean and Industry 4.0 has dissolved. The most efficient production environments now operate on a "Lean 4.0" model, using real-time data to fuel Continuous Improvement. 【web-industryidx-c4210dc3】</p>
+        <div class="card-meta">
+          <div class="meta-info">
+            <span>Industry IDX</span>
+            <span class="meta-date"><i data-lucide="calendar" size="12"></i> Feb 19, 2026</span>
+          </div>
+          <a href="https://industryidx.com/lean-industry-4-0-data-integration-2026/" class="link-btn" target="_blank">Read Article <i data-lucide="arrow-right" size="16"></i></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="cpu"></i>
+          <span class="tag">AI & Lean</span>
+        </div>
+        <h2>Value-Stream Mapping Is Your Missing AI Superpower</h2>
+        <p>How value-stream management provides essential benefits for adopting AI in any industry, helping teams move faster while addressing instability and organizational context. 【web-lean-a26d7348】</p>
+        <div class="card-meta">
+          <div class="meta-info">
+            <span>Lean Enterprise Institute</span>
+            <span class="meta-date"><i data-lucide="calendar" size="12"></i> Feb 4, 2026</span>
+          </div>
+          <a href="https://www.lean.org/the-lean-post/articles/value-stream-mapping-is-your-missing-ai-superpower/" class="link-btn" target="_blank">Read Article <i data-lucide="arrow-right" size="16"></i></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="zap"></i>
+          <span class="tag">Digital Transformation</span>
+        </div>
+        <h2>Digital Lean in Manufacturing: A 2026 Upgrade</h2>
+        <p>Familiar lean tools like daily huddles and kanban are getting wired into real-time data and automation, adding speed and visibility to classic waste reduction. 【web-shoplogix-d04fb156】</p>
+        <div class="card-meta">
+          <div class="meta-info">
+            <span>Shoplogix</span>
+            <span class="meta-date"><i data-lucide="calendar" size="12"></i> Jan 28, 2026</span>
+          </div>
+          <a href="https://shoplogix.com/it/?p=16809&post_type=post" class="link-btn" target="_blank">Read Article <i data-lucide="arrow-right" size="16"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title"><i data-lucide="briefcase"></i> Competitor Announcements (UK)</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="calendar"></i>
+          <span class="tag">Event Announcement</span>
+        </div>
+        <h2>UK Lean Summit 2026</h2>
+        <p>The Lean Enterprise Academy has redesigned the UK Lean Summit for 2026, moving to a focused one-day event on April 29th at The Spine in Liverpool, alongside new Lean Practice Days in collaboration with Toyota UK. 【web-planetlean-b980a69a】</p>
+        <div class="card-meta">
+          <div class="meta-info">
+            <span>Lean Enterprise Academy</span>
+            <span class="meta-date"><i data-lucide="calendar" size="12"></i> Apr 2026</span>
+          </div>
+          <a href="https://www.planet-lean.com/articles/inside-the-uk-lean-summit-2026" class="link-btn" target="_blank">Read Article <i data-lucide="arrow-right" size="16"></i></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="graduation-cap"></i>
+          <span class="tag">Training Partnership</span>
+        </div>
+        <h2>WYMS Teams Up with Fluere</h2>
+        <p>West Yorkshire Manufacturing Services (WYMS) has partnered with Fluere to launch a new range of lean courses, including a 2-Day Lean Techniques program running through May 2026. 【web-wyms-00ab608d】</p>
+        <div class="card-meta">
+          <div class="meta-info">
+            <span>WYMS & Fluere</span>
+            <span class="meta-date"><i data-lucide="calendar" size="12"></i> 2026</span>
+          </div>
+          <a href="https://wyms.co.uk/news/wyms-teams-fluere-deliver-lean-manufacturing-training" class="link-btn" target="_blank">Read Article <i data-lucide="arrow-right" size="16"></i></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="award"></i>
+          <span class="tag">Leadership Program</span>
+        </div>
+        <h2>First Line Lean Leader Programme</h2>
+        <p>The Manufacturers Network is launching a seven-day practitioner-led programme starting May 28, 2026, designed to build practical lean leadership capability for supervisors and team leaders. 【web-manufacturersnetwork-f96e2d1d】</p>
+        <div class="card-meta">
+          <div class="meta-info">
+            <span>Manufacturers Network</span>
+            <span class="meta-date"><i data-lucide="calendar" size="12"></i> Feb 23, 2026</span>
+          </div>
+          <a href="https://www.manufacturersnetwork.co.uk/event-details/lean-leader-programme" class="link-btn" target="_blank">Read Article <i data-lucide="arrow-right" size="16"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
